@@ -1,14 +1,13 @@
 -## II. SƠ ĐỒ USECASE
 
 ### 1. Sơ đồ USECASE tổng quát
-![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/623ef5a9-cfc4-4541-b27f-4ae5ef4390d2)
+![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/ba1e5397-e9eb-406f-8cb3-6efdae59a56d)
 
-### 2. USECASE Quản lý độc giả
+### 2. USECASE Chức năng đăng nhập
 ![image](https://github.com/ErikPham18/CNPM/assets/92604333/b5ef3ade-05b2-4edb-be55-811fa087b3ac)
 
-### 2.1 Độc giả
+### 2.1 đăng nhập
 
-##### 2.1.1 Thêm
 | Mô tả | Cho phép người dùng thêm độc giả | 
 | --------------- | --------------- | 
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý độc giả<br> 2. Người dùng chọn chức năng sau: • Độc giả <br> 3. Chọn thêm mới 1 đối tượng độc giả <br> 4. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 5. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy (bấm vào button huỷ) thì tắt đi form thêm mới hoặc thêm thất bại thì thông báo lỗi và yêu cầu nhập lại.| 
@@ -18,39 +17,8 @@
 | Post-condition | Thông báo ghi thành công/ thất bại.|
 | Điểm mở rộng | Không có |
 
-##### 2.1.2 Xóa
-| Mô tả | Cho phép người dùng xóa một đối tượng độc giả | 
-| --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý độc giả<br> 2. Người dùng chọn chức năng sau: • Độc giả <br> 3. Chọn  đối tượng cần xóa và click vào button xoá <br> 4. Thông báo thành công khi xóa thành công, nếu không thành công thông báo thất bại.| 
-| Dòng sự kiện phụ | Không có | 
-| Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
-| Post-condition | Thông báo xóa thành công / thất bại.|
-| Điểm mở rộng | Không có |
+### 2.2 Đăng ký tài khoản
 
-##### 2.1.3 Sửa
-| Mô tả | Cho phép người dùng chỉnh sửa một đối tượng độc giả | 
-| --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý độc giả <br> 2. Người dùng chọn chức năng sau: • Độc giả <br> 3. Chọn  đối tượng cần sửa <br> 4. Thay đổi thông tin đối tượng. <br> 5. Hệ thống kiểm tra tính đúng đắn của đối tượng. <br> 6. Thông báo thành công khi sửa thành công hoặc thất bại khi sửa thất bại.| 
-| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác sửa trở về dòng sự kiện 3. Nếu thông tin không hợp lý thông báo lỗi yêu cầu nhập lại. | 
-| Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
-| Post-condition | Thông báo sửa thành công / thất bại.|
-| Điểm mở rộng | Không có |
-
-##### 2.1.4 Tìm kiếm
-| Mô tả | Cho phép người dùng chỉnh tìm kiếm một đối tượng độc giả | 
-| --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý độc giả<br> 2. Người dùng chọn chức năng sau: • Độc giả <br> 3. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện.| 
-| Dòng sự kiện phụ | Không có| 
-| Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
-| Post-condition | Không có |
-| Điểm mở rộng | Không có |
-
-### 2.2 Loại độc giả
-
-##### 2.2.1 Thêm
 | Mô tả | Cho phép người dùng thêm loại độc giả | 
 | --------------- | --------------- | 
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý độc giả<br> 2. Người dùng chọn chức năng sau: • Loại độc giả <br> 3. Chọn thêm mới 1 đối tượng loại độc giả <br> 4. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 5. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy (bấm vào button huỷ) thì tắt đi form thêm mới hoặc thêm thất bại thì thông báo lỗi và yêu cầu nhập lại.| 
@@ -60,34 +28,15 @@
 | Post-condition | Thông báo ghi thành công/ thất bại.|
 | Điểm mở rộng | Không có |
 
-##### 2.2.2 Xóa
-| Mô tả | Cho phép người dùng xóa một đối tượng loại độc giả | 
-| --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý độc giả<br> 2. Người dùng chọn chức năng sau: • Loại độc giả <br> 3. Chọn  đối tượng cần xóa và click vào button xoá <br> 4. Thông báo thành công khi xóa thành công, nếu không thành công thông báo thất bại.| 
-| Dòng sự kiện phụ | Không có | 
-| Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
-| Post-condition | Thông báo xóa thành công / thất bại.|
-| Điểm mở rộng | Không có |
+### 2.3 Quên mật khẩu
 
-##### 2.2.3 Sửa
-| Mô tả | Cho phép người dùng chỉnh sửa một đối tượng loại độc giả | 
+| Mô tả | Cho phép người dùng thêm loại độc giả | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý độc giả<br> 2. Người dùng chọn chức năng sau: • Loại độc giả <br> 3. Chọn  đối tượng cần sửa <br> 4. Thay đổi thông tin đối tượng. <br> 5. Hệ thống kiểm tra tính đúng đắn của đối tượng. <br> 6. Thông báo thành công khi sửa thành công hoặc thất bại khi sửa thất bại.| 
-| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác sửa trở về dòng sự kiện 3. Nếu thông tin không hợp lý thông báo lỗi yêu cầu nhập lại. | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý độc giả<br> 2. Người dùng chọn chức năng sau: • Loại độc giả <br> 3. Chọn thêm mới 1 đối tượng loại độc giả <br> 4. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 5. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy (bấm vào button huỷ) thì tắt đi form thêm mới hoặc thêm thất bại thì thông báo lỗi và yêu cầu nhập lại.| 
+| Dòng sự kiện phụ | Nếu User chọn “Hủy” thao tác thêm, thoát và bắt đầu lại dòng 3 sự kiện chính | 
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
-| Post-condition | Thông báo sửa thành công / thất bại.|
-| Điểm mở rộng | Không có |
-
-##### 2.2.4 Tìm kiếm
-| Mô tả | Cho phép người dùng chỉnh tìm kiếm một đối tượng loại độc giả | 
-| --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý độc giả<br> 2. Người dùng chọn chức năng sau: • Loại độc giả <br> 3. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện.| 
-| Dòng sự kiện phụ | Không có| 
-| Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
-| Post-condition | Không có |
+| Post-condition | Thông báo ghi thành công/ thất bại.|
 | Điểm mở rộng | Không có |
 
 ### 3. USECASE Quản lý sách
