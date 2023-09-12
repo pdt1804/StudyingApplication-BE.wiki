@@ -39,16 +39,10 @@
 | Post-condition | Thông báo xác nhận thành công/ thất bại.|
 | Điểm mở rộng | Không có |
 
-### 3. USECASE Quản lý sách
-**Thủ thư và Quản lí**
+### 3. USECASE Quản lý thông báo
 
-![sách](https://github.com/pdt1804/CNPM/assets/93442902/09bad42f-baf8-49eb-a2a1-f317df8d03d0)
+%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20value%3D%22%26amp%3Blt%3B%26amp%3Blt%3Bextend%26amp%3Bgt%3B%26amp%3Bgt%3B%22%20style%3D%22endArrow%3Dopen%3BendSize%3D12%3Bdashed%3D1%3Bhtml%3D1%3Brounded%3D0%3BexitX%3D0.5%3BexitY%3D0%3BexitDx%3D0%3BexitDy%3D0%3BentryX%3D-0.007%3BentryY%3D0.388%3BentryDx%3D0%3BentryDy%3D0%3BentryPerimeter%3D0%3B%22%20edge%3D%221%22%20parent%3D%221%22%3E%3CmxGeometry%20x%3D%22-0.0389%22%20y%3D%2218%22%20width%3D%22160%22%20relative%3D%221%22%20as%3D%22geometry%22%3E%3CmxPoint%20x%3D%22339%22%20y%3D%22345%22%20as%3D%22sourcePoint%22%2F%3E%3CmxPoint%20x%3D%22589%22%20y%3D%22201%22%20as%3D%22targetPoint%22%2F%3E%3CmxPoint%20as%3D%22offset%22%2F%3E%3C%2FmxGeometry%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E
 
-**Độc giả**
-
-![image](https://github.com/pdt1804/CNPM/assets/92604333/c5a94ce1-bc54-4120-9f89-39312aadecca)
-
-![quản lý sách_docgia](https://github.com/pdt1804/CNPM/assets/93442902/147094ba-3da2-42b7-8b2f-631f8926e95b)
 #### 3.1 Tựa sách
 
 ##### 3.1.1 Thêm
