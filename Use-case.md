@@ -1,7 +1,7 @@
 ## II. SƠ ĐỒ USECASE
 
 ### 1. Sơ đồ USECASE tổng quát
-![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/ba1e5397-e9eb-406f-8cb3-6efdae59a56d)
+![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/ac7b2ba2-850e-4f17-9212-b2fbd02849ae)
 
 ### 2. USECASE Chức năng đăng nhập
 ![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/608d0819-8486-435b-8f9c-77581eaac60a)
