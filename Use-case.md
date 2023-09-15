@@ -40,10 +40,9 @@
 | Điểm mở rộng | Không có |
 
 ### 3. USECASE Quản lý thông báo
+![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/2679423f-7f94-411b-80cb-9a99ef38f38f)
 
-Ảnh quản lí thông báo
-
-#### 3.1 Thêm thông báo (Gửi thông báo)
+#### 3.1 Thêm thông báo (Tạo và gửi thông báo)
 | Mô tả | Cho phép người dùng thêm các đối tượng thông báo | 
 | --------------- | --------------- | 
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý thông báo <br> 2. Người dùng chọn chức năng sau: • Soạn thông báo <br> 3. Người dùng nhập đầy đủ thông tin đối tượng gửi đến (id) và nội dung thông báo. <br> 5. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy (Click vào button huỷ trong soạn thông báo) thì tắt màn hình thêm/gửi hoặc thêm/gửi thất bại thì thông báo lỗi và yêu cầu nhập lại.| 
@@ -73,7 +72,7 @@
 | Post-condition | Không có |
 | Điểm mở rộng | Không có |
 
-#### 3.4 Lấy tất cả thông báo
+#### 3.4 Lấy tất cả thông báo của user
 | Mô tả | Cho phép người dùng lấy tất cả đối tượng thông báo | 
 | --------------- | --------------- | 
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Hệ thống thực hiện tra cứu thông tin thông báo tương ứng với người dùng tài khoản. <br> 3. Hiển thị kết quả lên giao diện.| 
