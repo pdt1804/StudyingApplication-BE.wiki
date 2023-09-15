@@ -45,7 +45,7 @@
 #### 3.1 Thêm thông báo (Tạo và gửi thông báo)
 | Mô tả | Cho phép người dùng thêm các đối tượng thông báo | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý thông báo <br> 2. Người dùng chọn chức năng sau: • Soạn thông báo <br> 3. Người dùng nhập đầy đủ thông tin đối tượng gửi đến (id) và nội dung thông báo. <br> 5. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy (Click vào button huỷ trong soạn thông báo) thì tắt màn hình thêm/gửi hoặc thêm/gửi thất bại thì thông báo lỗi và yêu cầu nhập lại.| 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý nhóm học tập và mở nhóm học tập muốn gửi thông báo <br> 2. Người dùng chọn chức năng sau: • Soạn thông báo <br> 3. Người dùng nhập đầy đủ nội dung thông báo. <br> 5. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy (Click vào button huỷ trong soạn thông báo) thì tắt màn hình thêm/gửi hoặc thêm/gửi thất bại thì thông báo lỗi và yêu cầu nhập lại.| 
 | Dòng sự kiện phụ | Nếu User chọn “Hủy” thì thao tác thêm/gửi bị thoát đi và bắt đầu lại dòng 1 sự kiện chính | 
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
