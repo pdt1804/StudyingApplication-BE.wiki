@@ -6,7 +6,7 @@
 ### 2. USECASE Chức năng đăng nhập
 ![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/9bef844f-217f-4626-9ab9-08098d2b2839)
 
-#### 2.1 đăng nhập
+#### 2.1 Đăng nhập
 
 | Mô tả | Cho phép người dùng xác thực và đăng nhập vào tài khoản | 
 | --------------- | --------------- | 
@@ -127,68 +127,60 @@
 | Điểm mở rộng | Không có |
 
 ### 5. USECASE Quản lý bạn bè
+![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/cc33118b-f2af-40ac-869e-a16b560a8f23)
 
-![quản lý báo cáo](https://github.com/pdt1804/CNPM/assets/93442902/2c0eae07-6cc4-4b3e-9abf-2aa993422045)
-
-#### 5.1 Báo cáo sách trả trễ
-
-##### 5.1.1 Thêm
-
-| Mô tả | Cho phép người dùng thêm báo cáo sách trả trễ | 
+#### 5.1 Thêm bạn bè
+| Mô tả | Cho phép người dùng thêm bạn bè | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Báo cáo thống kê <br> 2. Người dùng chọn chức năng sau: • Sách trả trễ <br> 3. Chọn tạo báo cáo. | 
-| Dòng sự kiện phụ | Không có |
+| Dòng sự kiện chính| 1. Vào chức năng quản lí bạn bè <br> 2. Vào bạn bè chúng ta muốn kết bạn <br> 3. Ấn vào kết bạn
+| Dòng sự kiện phụ | Có thể bấm lại vào button kết bạn sau khi đã bấm kết bạn để thu hồi lời mời kết bạn |
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
 | Post-condition | Không có |
 | Điểm mở rộng | Không có |
 
-##### 5.1.2 In
-
-| Mô tả | Cho phép người dùng in báo cáo sách trả trễ | 
+#### 5.2 Xoá bạn bè
+| Mô tả | Cho phép người dùng xoá bạn bè | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Báo cáo thống kê <br> 2. Người dùng chọn chức năng sau: • Sách trả trễ <br> 3. Chọn tạo báo cáo. <br> 4. Xác nhận in báo cáo. <br> 5. Hệ thống đưa ra phương án in báo cáo. <br> 6. Thông báo thành công khi in thành công hoặc thất bại khi in báo cáo thất bại.| 
-| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác in trở về dòng sự kiện 3. |
+| Dòng sự kiện chính| 1. Vào chức năng quản lí bạn bè <br> 2. Vào bạn bè chúng ta muốn xoá kết bạn <br> 3. Ấn vào xoá kết bạn
+| Dòng sự kiện phụ | Không có |
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
 | Post-condition | Không có |
 | Điểm mở rộng | Không có |
 
-
-#### 5.2 Báo cáo sách mượn theo thể loại
-##### 5.2.1 Thêm
-
-| Mô tả | Cho phép người dùng thêm báo cáo sách mượn theo thể loại dựa theo ngày mượn | 
+#### 5.3 Tìm kiếm bạn bè
+| Mô tả | Cho phép người dùng tìm kiếm bạn bè theo ID, hoặc theo tiêu chí: điểm mạnh và điểm yếu, cùng tuổi hay cùng ngành | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Báo cáo thống kê <br> 2. Người dùng chọn chức năng sau: • Mượn theo thể loại <br> 3. Chọn tạo báo cáo. | 
-| Dòng sự kiện phụ | Không có |
+| Dòng sự kiện chính| 1. Vào chức năng quản lí bạn bè, chọn mục tìm kiếm <br> 2. Chọn tìm kiếm theo ID hoặc hệ thống tự tìm người phù hợp theo tiêu chí <br> 3. Hệ thống sẽ lọc ra những người phù hợp gửi đến bạn để bạn chọn và kết bạn.
+| Dòng sự kiện phụ | Nếu ấn vào button "trở lại" ở bước 3 thì sẽ quay về bước 2 để thực hiện tìm kiếm mới, Nếu ấn vào button "trở lại" ở bước 2 thì sẽ quay về bước 1 để thực hiện chọn cách tìm kiếm khác|
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
 | Post-condition | Không có |
 | Điểm mở rộng | Không có |
 
-##### 5.2.2 In
-
-| Mô tả | Cho phép người dùng in báo cáo sách mượn theo thể loại dựa theo ngày mượn | 
+#### 5.4 Quản lí danh sách kết bạn chờ xác nhận
+##### 5.4.1 Xác nhận kết bạn
+| Mô tả | Cho phép người dùng xác nhận 1 lời mời kết bạn | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Báo cáo thống kê <br> 2. Người dùng chọn chức năng sau: • Mượn theo thể loại <br> 3. Chọn tạo báo cáo. <br> 4. Xác nhận in báo cáo. <br> 5. Hệ thống đưa ra phương án in báo cáo. <br> 6. Thông báo thành công khi in thành công hoặc thất bại khi in báo cáo thất bại.| 
-| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác in trở về dòng sự kiện 3. |
+| Dòng sự kiện chính| 1. Vào chức năng quản lí bạn bè <br> 2. Chọn mục Lời mời kết bạn <br> 3. Hệ thống sẽ lọc và hiển thị danh sách. <br> 4. Ấn vào button xác nhận nếu bạn muốn kết bạn với người dùng đã gửi.
+| Dòng sự kiện phụ | Không có|
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
 | Post-condition | Không có |
 | Điểm mở rộng | Không có |
 
-##### 5.2.3 Xóa
-| Mô tả | Cho phép người dùng xóa báo cáo sách mượn theo thể loại. | 
+##### 5.4.2 Từ chối kết bạn
+| Mô tả | Cho phép người dùng từ chối 1 lời mời kết bạn | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Báo cáo thống kê <br> 2. Người dùng chọn chức năng sau: • Mượn theo thể loại <br> 3. Chọn đối tượng cần xóa và click vào button xoá <br> 4. Thông báo thành công khi xóa thành công hoặc thất bại khi xoá thất bại.| 
-| Dòng sự kiện phụ | Không có | 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí bạn bè <br> 2. Chọn mục Lời mời kết bạn <br> 3. Hệ thống sẽ lọc và hiển thị danh sách. <br> 4. Ấn vào button từ chối nếu bạn muốn từ chối lời mời kết bạn với người dùng đã gửi.
+| Dòng sự kiện phụ | Không có|
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
-| Post-condition | Thông báo xóa thành công / thất bại.|
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có |
 | Điểm mở rộng | Không có |
 
-### 6. USECASE Quản lý người dùng
+### 6. USECASE Quản lý 
 
 ![quản lý người dùng](https://github.com/pdt1804/CNPM/assets/93442902/d819fa35-fa9a-4aad-9f8b-509245b17eeb)
 #### 6.1 Người dùng
