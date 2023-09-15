@@ -3,7 +3,7 @@
 ### 1. Sơ đồ USECASE tổng quát
 ![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/ac7b2ba2-850e-4f17-9212-b2fbd02849ae)
 
-### 2. USECASE Chức năng đăng nhập
+### 2. USECASE Quản lí tài khoản
 ![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/9bef844f-217f-4626-9ab9-08098d2b2839)
 
 #### 2.1 Đăng nhập
@@ -223,16 +223,36 @@
 | Post-condition | Không có.|
 | Điểm mở rộng | Không có |
 
-### 7. USECASE Quản lý tài liệu
+### 7. USECASE Quản lý tài liệu (PDF, Word,...)
+![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/6477fc06-3189-48a0-b59e-fcac8ed8de43)
 
-![quy định](https://github.com/pdt1804/CNPM/assets/93442902/661d3f44-6624-4499-b5a2-59ca5621fa03)
-
-| Mô tả | Cho phép người dùng thay đổi quy định của thư viện | 
+#### 7.1 Thêm tài liệu
+| Mô tả | Cho phép người dùng thêm tài liệu | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Thay đổi quy định <br> 2. Thay đổi quy định theo yêu cầu của người dùng <br> 3. Click vào button Lưu <br> 4. Hiển thị thông báo thành công lên giao diện.| 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập, chọn nhóm học tập, bấm vào mục tại liệu <br> 2. Bấm vào thêm tài liệu <br> 3. Chọn tài liệu muốn thêm và ấn xác nhận <br> 4. Hệ thống sẽ load lại danh sách tài liệu sau khi đã thêm thành công.| 
+| Dòng sự kiện phụ | Ở sự kiện 3, bấm vào button huỷ thì sẽ quay lại sự kiện 1| 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có.|
+| Điểm mở rộng | Không có |
+
+#### 7.2 Xoá tài liệu
+| Mô tả | Cho phép người dùng xoá tài liệu | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập, chọn nhóm học tập, bấm vào mục tại liệu <br> 2. Bấm vào button xoá ở tài liệu muốn xoá <br> 3. Ấn vào button chắc chắn xoá <br> 4. Hệ thống sẽ load lại danh sách tài liệu sau khi đã xoá thành công.| 
+| Dòng sự kiện phụ | Ở sự kiện 3, nếu click vào button huỷ sẽ quay lại sự kiện 1| 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có.|
+| Điểm mở rộng | Không có |
+
+#### 7.3 Xem tài liệu
+| Mô tả | Cho phép người dùng xem tài liệu | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập, chọn nhóm học tập, bấm vào mục tại liệu <br> 2. Click vào tài liệu bạn muốn mở ra xem <br> | 
 | Dòng sự kiện phụ | Không có| 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
 | Post-condition | Không có.|
 | Điểm mở rộng | Không có |
 
