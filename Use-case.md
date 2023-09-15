@@ -6,7 +6,7 @@
 ### 2. USECASE Chức năng đăng nhập
 ![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/9bef844f-217f-4626-9ab9-08098d2b2839)
 
-### 2.1 đăng nhập
+#### 2.1 đăng nhập
 
 | Mô tả | Cho phép người dùng xác thực và đăng nhập vào tài khoản | 
 | --------------- | --------------- | 
@@ -17,7 +17,7 @@
 | Post-condition | Thông báo thành công/ thất bại.|
 | Điểm mở rộng | Không có |
 
-### 2.2 Đăng ký tài khoản
+#### 2.2 Đăng ký tài khoản
 
 | Mô tả | Cho phép người dùng tạo tài khoản | 
 | --------------- | --------------- | 
@@ -28,7 +28,7 @@
 | Post-condition | Thông báo tạo thành công/ thất bại.|
 | Điểm mở rộng | Không có |
 
-### 2.3 Quên mật khẩu
+#### 2.3 Quên mật khẩu
 
 | Mô tả | Cho phép người dùng lấy lại tài khoản bằng cách đổi mật khẩu | 
 | --------------- | --------------- | 
@@ -48,7 +48,7 @@
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý thông báo <br> 2. Người dùng chọn chức năng sau: • Soạn thông báo <br> 3. Người dùng nhập đầy đủ thông tin đối tượng gửi đến (id) và nội dung thông báo. <br> 5. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy (Click vào button huỷ trong soạn thông báo) thì tắt màn hình thêm/gửi hoặc thêm/gửi thất bại thì thông báo lỗi và yêu cầu nhập lại.| 
 | Dòng sự kiện phụ | Nếu User chọn “Hủy” thì thao tác thêm/gửi bị thoát đi và bắt đầu lại dòng 1 sự kiện chính | 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là nhà tuyển dụng hoặc người lao động đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
 | Post-condition | Thông báo thêm/gửi thành công/thất bại.|
 | Điểm mở rộng | Không có |
 
@@ -58,7 +58,7 @@
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý thông báo <br> 2. Người dùng chọn chức năng sau: • Xoá thông báo <br> 3. Chọn đối tượng cần xóa và click vào checkbox để đánh dấu xoá <br> 4. Ấn vào Dutton xoá và ấn vào Button chắc chắn <br> 4. Thông báo thành công khi xóa thành công hoặc thất bại khi xoá thất bại.| 
 | Dòng sự kiện phụ | Nếu Click lại Button xoá thì sẽ trở lại bước 1 | 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là nhà tuyển dụng hoặc người lao động đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
 | Post-condition | Thông báo xóa thành công / thất bại.|
 | Điểm mở rộng | Không có |
 
@@ -68,17 +68,17 @@
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý thông báo <br> 2. Người dùng chọn thông báo muốn mở ra xem <br> | 
 | Dòng sự kiện phụ | Chọn “trở lại” để chấm dứt thao tác xem trở về dòng sự kiện 1.| 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là nhà tuyển dụng hoặc người lao động đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
 | Post-condition | Không có |
 | Điểm mở rộng | Không có |
 
 #### 3.4 Lấy tất cả thông báo của user
-| Mô tả | Cho phép người dùng lấy tất cả đối tượng thông báo | 
+| Mô tả | Cho phép người dùng lấy tất cả đối tượng thông báo của user| 
 | --------------- | --------------- | 
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý sách <br> 2. Hệ thống thực hiện tra cứu thông tin thông báo tương ứng với người dùng tài khoản. <br> 3. Hiển thị kết quả lên giao diện.| 
 | Dòng sự kiện phụ | Không có| 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là nhà tuyển dụng hoặc người lao động đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
 | Post-condition | Không có.|
 | Điểm mở rộng | Không có |
 
@@ -88,92 +88,45 @@
 | Dòng sự kiện chính| 1. Vào chức năng Quản lý thông báo <br> 2. Gõ vào thanh tìm kiếm nội dung cần tìm kiếm, hệ thống sẽ lọc các header có nội dung tương ứng. <br> 3. Hiển thị kết quả lên giao diện.| 
 | Dòng sự kiện phụ | Không có| 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là nhà tuyển dụng hoặc người lao động đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
 | Post-condition | Không có.|
 | Điểm mở rộng | Không có |
 
 
-### 4. USECASE Quản lý tài khoản
+### 4. USECASE Quản lý thông tin cá nhân
+![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/88fdc276-b410-46d5-a083-78d61c47a96f)
 
-![quản lý phiếu](https://github.com/pdt1804/CNPM/assets/93442902/09260c5d-a838-4429-a1bd-a6ebc3e7a270)
-
-![quản lý mượn trả sách_nguoidung](https://github.com/pdt1804/CNPM/assets/93442902/24c5eff2-526d-46b9-bb5f-9691286981bf)
-
-#### 4.1 Thêm phiếu mượn/trả
-| Mô tả | Cho phép người dùng thêm phiếu mượn trả| 
+#### 4.1 Xem thông tin cá nhân
+| Mô tả | Cho phép người dùng lấy tất cả thông tin của tài khoản| 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý mượn trả sách <br> 2. Chọn thêm mới 1 đối tượng <br> 3. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 4. Hệ thông kiểm tra tính hợp lý chính xác. <br> 5. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy hoặc thêm thất bại thông báo lỗi và yêu cầu nhập lại.| 
-| Dòng sự kiện phụ | Nếu User chọn “Hủy” thao tác thêm thoát và bắt đầu lại dòng 3 sự kiện chính | 
+| Dòng sự kiện chính| 1. Vào chức năng Thông tin người dùng <br> 2. Hệ thống thực hiện tra cứu thông tin tương ứng với người dùng tài khoản. <br> 3. Hiển thị kết quả lên giao diện.| 
+| Dòng sự kiện phụ | Không có| 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
-| Post-condition | Thông báo ghi thành công/ thất bại.|
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có.|
 | Điểm mở rộng | Không có |
 
-#### 4.2 Sửa trạng thái phiếu
-| Mô tả | Cho phép người dùng chỉnh sửa một trạng thái phiếu mượn trả| 
+#### 4.2 Sửa thông tin cá nhân
+| Mô tả | Cho phép người dùng chỉnh sửa thông tin cá nhân| 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý mượn trả <br> 2. Chọn  đối tượng cần sửa <br> 3. Thay đổi thông tin đối tượng. <br> 4. Hệ thống kiểm tra tính đúng đắn của đối tượng. <br> 5. Thông báo thành công khi sửa thành công hoặc thất bại khi sửa thất bại.| 
-| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác sửa trở về dòng sự kiện 3. Nếu thông tin không hợp lý thông báo lỗi yêu cầu nhập lại. | 
+| Dòng sự kiện chính| 1. Vào chức năng Thông tin người dùng, chọn button chỉnh sửa thông tin cá nhân <br> 2. Chọn mục cần sửa <br> 3. Thay đổi thông tin mục cần chỉnh sửa. <br> 4. Ấn vào button lưu để hệ thống kiểm tra tính hợp lệ của thông tin. <br> 5. Thông báo thành công khi sửa thành công hoặc thất bại khi sửa thất bại.| 
+| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác sửa trở về dòng sự kiện 1. | 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
 | Post-condition | Thông báo sửa thành công / thất bại.|
 | Điểm mở rộng | Không có |
 
-#### 4.3 Tìm kiếm
-| Mô tả | Cho phép người dùng chỉnh tìm kiếm một đối tượng phiếu mượn trả | 
+#### 4.3 Đổi mật khẩu
+| Mô tả | Cho phép người dùng đổi mật khẩu tài khoản | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý mượn trả <br> 2. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 3. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 4. Hiển thị kết quả lên giao diện.| 
-| Dòng sự kiện phụ | Không có| 
+| Dòng sự kiện chính| 1. Vào chức năng Thông tin người dùng, chọn button đổi mật khẩu <br> 2. Nhập vào đó các thông tin yêu cầu của hệ thống <br> 3. Hệ thống thực hiện xác thực các thông tin đã nhập có đúng hay không. <br> 4. Thông báo thành công khi cập nhật ở CSDL còn thông báo thất bại khi gặp thất bại do lỗi xác thực thông tin không hợp lệ| 
+| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác sửa trở về dòng sự kiện 1.| 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là độc giả đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
 | Post-condition | Không có.|
 | Điểm mở rộng | Không có |
 
-#### 4.4 Xuất phiếu mượn trả
-
-| Mô tả | Cho phép người dùng in phiếu mượn trả | 
-| --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý phiếu mượn trả <br> 2. Chọn  đối tượng cần in phiếu <br> 3. Xác nhận in phiếu. <br> 4. Hệ thống đưa ra phương án in đối tượng. <br> 5. Thông báo thành công khi in thành công hoặc thất bại khi in thất bại.| 
-| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác in trở về dòng sự kiện 2. |
-| Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
-| Post-condition | Thông báo in thành công / thất bại.|
-| Điểm mở rộng | Không có |
-
-#### 4.5 Phiếu thu
-##### 4.5.1 Thêm
-| Mô tả | Cho phép người dùng thêm phiếu thu | 
-| --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý phiếu thu <br> 2. Chọn thêm mới 1 đối tượng <br> 3. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 4. Hệ thông kiểm tra tính hợp lý chính xác. <br> 5. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy hoặc thêm thất bại thông báo lỗi và yêu cầu nhập lại.| 
-| Dòng sự kiện phụ | Nếu User chọn “Hủy” thao tác thêm thoát và bắt đầu lại dòng 2 sự kiện chính | 
-| Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
-| Post-condition | Thông báo ghi thành công/ thất bại.|
-| Điểm mở rộng | Không có |
-
-##### 4.5.2 In phiếu
-
-| Mô tả | Cho phép người dùng in phiếu thu | 
-| --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý phiếu thu <br> 2. Chọn  đối tượng cần in phiếu thu <br> 3. Xác nhận in phiếu thu. <br> 4. Hệ thống đưa ra phương án in đối tượng. <br> 5. Thông báo thành công khi in thành công hoặc thất bại khi in thất bại.| 
-| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác in trở về dòng sự kiện 2. |
-| Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
-| Post-condition | Thông báo in thành công / thất bại.|
-| Điểm mở rộng | Không có |
-
-##### 4.5.3 Tìm kiếm phiếu thu
-| Mô tả | Cho phép người dùng chỉnh tìm kiếm một phiếu phạt theo tên đọc giả | 
-| --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý phiếu thu. <br> 2. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 3. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 4. Hiển thị kết quả lên giao diện.| 
-| Dòng sự kiện phụ | Không có| 
-| Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
-| Post-condition | Không có.|
-| Điểm mở rộng | Không có |
-
-
-### 5. USECASE Quản lý báo cáo
+### 5. USECASE Quản lý bạn bè
 
 ![quản lý báo cáo](https://github.com/pdt1804/CNPM/assets/93442902/2c0eae07-6cc4-4b3e-9abf-2aa993422045)
 
