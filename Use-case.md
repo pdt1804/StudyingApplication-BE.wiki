@@ -127,7 +127,7 @@
 | Điểm mở rộng | Không có |
 
 ### 5. USECASE Quản lý bạn bè
-![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/cc33118b-f2af-40ac-869e-a16b560a8f23)
+![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/39957770-19b3-45c7-b89c-48bb1e330689)
 
 #### 5.1 Thêm bạn bè
 | Mô tả | Cho phép người dùng thêm bạn bè | 
@@ -150,9 +150,9 @@
 | Điểm mở rộng | Không có |
 
 #### 5.3 Tìm kiếm bạn bè
-| Mô tả | Cho phép người dùng tìm kiếm bạn bè theo ID, hoặc theo tiêu chí: điểm mạnh và điểm yếu, cùng tuổi hay cùng ngành | 
+| Mô tả | Cho phép người dùng tìm kiếm bạn bè theo ID, hoặc theo tiêu chí: điểm mạnh và điểm yếu, cùng tuổi hay cùng ngành, Hệ thống sẽ lọc ra danh sách các user khác phù hợp với mình hoặc sẽ chọn ra 1 người phù hợp với mình nhất | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng quản lí bạn bè, chọn mục tìm kiếm <br> 2. Chọn tìm kiếm theo ID hoặc hệ thống tự tìm người phù hợp theo tiêu chí <br> 3. Hệ thống sẽ lọc ra những người phù hợp gửi đến bạn để bạn chọn và kết bạn.
+| Dòng sự kiện chính| 1. Vào chức năng quản lí bạn bè, chọn mục tìm kiếm <br> 2. Chọn phương thức tìm kiếm trong 3 phương thức trên <br> 3. Hệ thống sẽ lọc ra (những) người phù hợp gửi đến bạn để bạn chọn và kết bạn.
 | Dòng sự kiện phụ | Nếu ấn vào button "trở lại" ở bước 3 thì sẽ quay về bước 2 để thực hiện tìm kiếm mới, Nếu ấn vào button "trở lại" ở bước 2 thì sẽ quay về bước 1 để thực hiện chọn cách tìm kiếm khác|
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
