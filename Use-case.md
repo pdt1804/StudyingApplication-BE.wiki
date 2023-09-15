@@ -1,4 +1,4 @@
-## II. SƠ ĐỒ USECASE
+## SƠ ĐỒ USECASE
 
 ### 1. Sơ đồ USECASE tổng quát
 ![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/ac7b2ba2-850e-4f17-9212-b2fbd02849ae)
@@ -256,35 +256,25 @@
 | Post-condition | Không có.|
 | Điểm mở rộng | Không có |
 
-### 8. USECASE Quản lí thông tin tài khoản
-![thông tin tài khoản](https://github.com/pdt1804/CNPM/assets/93442902/cfc2f485-8452-4a82-a2cd-a9b6f4bc1389)
+### 8. USECASE Nhắn tin, trao đổi (cho bạn bè hoặc nhóm học tập)
+![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/33f9b3a4-c1e0-4b9e-992f-5e6b3a6f773b)
 
-#### 8.1 Đăng nhập
-| Mô tả | Cho phép người dùng chỉnh đăng nhập vào tài khoản | 
+#### 8.1 Soạn và gửi tin nhắn
+| Mô tả | Cho phép người dùng gửi tin nhắn cho người dùng khác hoặc gửi trong nhóm học tập | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Khởi động ứng dụng <br> 2. Nhập thông tin yêu cầu <br> 3. Bấm vào button Đăng nhập. <br> 4. Hệ thống kiểm tra thông tin nhập vào có đúng hay không <br> 5. Thông báo thành công khi đăng nhập thành công hoặc thất bại khi đăng nhập thất bại.| 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập muốn nhắn hoặc vào quản lí bạn bè -> chọn bạn bè muốn nhắn <br> 2. Soạn nội dung muốn nhắn ở thanh tin nhắn <br> 3. Ấn vào gửi tin nhắn <br> | 
 | Dòng sự kiện phụ | Không có | 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là độc giả, quản lý hoặc thủ thư | 
-| Post-condition | Thông báo đổi mật khẩu thành công / thất bại.|
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có |
 | Điểm mở rộng | Không có |
 
-#### 8.2 Đổi mật khẩu
-| Mô tả | Cho phép người dùng chỉnh sửa mật khẩu của tài khoản | 
+#### 8.2 Load cuộc trò chuyện
+| Mô tả | Hiển thị cuộc trò chuyện | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng tài khoản <br> 2. Người dùng chọn chức năng sau: • Đổi mật khẩu <br> 3. Nhập thông tin yêu cầu (mật khẩu hiện tại, mật khẩu mới và xác nhận lại mật khẩu mới) <br> 4. Bấm vào button Lưu thay đổi. <br> 5. Hệ thống kiểm tra thông tin nhập vào, mật khẩu hiện tại đúng hay không, mật khẩu mới và xác nhận lại mật khẩu mới có giống nhau không <br> 6. Thông báo thành công khi đổi thành công hoặc thất bại khi đổi thất bại.| 
-| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác đổi mật khẩu và trả về màn hình giao diện thông tin tài khoản. Nếu thông tin không đúng thì thông báo lỗi và yêu cầu nhập lại.| 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập muốn nhắn hoặc vào quản lí bạn bè -> chọn bạn bè muốn nhắn <br> 2. Hệ thống sẽ tự động load cuộc trò chuyên và hiển thị lên giao diện | 
+| Dòng sự kiện phụ | Không có | 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là độc giả, quản lý hoặc thủ thư đã đăng nhập vào hệ thống | 
-| Post-condition | Thông báo đổi mật khẩu thành công / thất bại.|
-| Điểm mở rộng | Không có |
-
-#### 8.3 Quên mật khẩu
-| Mô tả | Cho phép người dùng chỉnh cập nhật lại mật khẩu của tài khoản khi quên mật khẩu| 
-| --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Khởi động ứng dụng <br> 2. Chọn chức năng "Quên mật khẩu" <br> 3. Nhập thông tin yêu cầu <br> 4. Bấm vào button Lưu thay đổi <br> 5. Hệ thống kiểm tra thông tin nhập vào cặp thông tin username và email có trùng khớp không <br> 6. Thông báo gửi mã thành công khi thực hiện thao tác chính xác và chuyển đến hộp thoại đổi mật khẩu. Thất bại chuyển đến kết thúc <br> 7. Nhập thông tin yêu cầu (mã xác nhận, mật khẩu mới và xác nhận lại mật khẩu mới) <br> 8. Bấm vào button Lưu thay đổi. <br> 9. Hệ thống kiểm tra thông tin nhập vào đúng hay không <br> 10. Thông báo thành công khi đổi thành công hoặc thất bại khi đổi thất bại.|
-| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác đổi mật khẩu và trả về màn hình giao diện thông tin tài khoản. Nếu thông tin không đúng thì thông báo lỗi và yêu cầu nhập lại.| 
-| Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là độc giả, quản lý hoặc thủ thư quên mật khẩu đăng nhập | 
-| Post-condition | Thông báo đổi mật khẩu thành công / thất bại.|
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có |
 | Điểm mở rộng | Không có |
