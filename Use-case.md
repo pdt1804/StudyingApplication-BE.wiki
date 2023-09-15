@@ -180,108 +180,50 @@
 | Post-condition | Không có |
 | Điểm mở rộng | Không có |
 
-### 6. USECASE Quản lý 
+### 6. USECASE Quản lý nhóm học tập
+![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/0df9f51b-c4e0-48b9-a72c-188e408ffc6b)
 
-![quản lý người dùng](https://github.com/pdt1804/CNPM/assets/93442902/d819fa35-fa9a-4aad-9f8b-509245b17eeb)
-#### 6.1 Người dùng
-
-##### 6.1.1 Thêm
-
-| Mô tả | Cho phép người dùng thêm các người dùng | 
+#### 6.1 Thêm nhóm học tập
+| Mô tả | Cho phép người dùng thêm các nhóm học tập | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý người dùng <br> 2. Người dùng chọn chức năng sau: • Người dùng <br> 3. Chọn thêm mới 1 đối tượng <br> 4. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 5. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy (Click vào button huỷ trong form thêm mới) thì tắt form thêm hoặc thêm thất bại thì thông báo lỗi và yêu cầu nhập lại.| 
-| Dòng sự kiện phụ | Nếu User chọn “Hủy” thì thao tác thêm bị thoát đi và bắt đầu lại dòng 3 sự kiện chính | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý nhóm học tập <br> 2. Người dùng chọn chức năng sau: • Tạo nhóm học tập <br> 3. Chọn thêm các thành viên và nhập tên nhóm <br> 4. Hệ thông kiểm tra tính hợp lý chính xác. <br> 5. Thông báo thành công khi được ghi vào CSDL, hoặc thêm thất bại thì thông báo lỗi và yêu cầu nhập lại.| 
+| Dòng sự kiện phụ | Nếu User chọn “Hủy” thì thao tác thêm nhóm bị thoát đi và bắt đầu lại dòng 1 sự kiện chính | 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
 | Post-condition | Thông báo ghi thành công/ thất bại.|
 | Điểm mở rộng | Không có |
 
-##### 6.1.2 Xóa
-| Mô tả | Cho phép người dùng xóa một đối tượng người dùng | 
+#### 6.2 Xóa nhóm học tập
+| Mô tả | Cho phép người dùng xóa một đối tượng nhóm học tập (rời nhóm)| 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý người dùng <br> 2. Người dùng chọn chức năng sau: • Người dùng <br> 3. Chọn đối tượng cần xóa và click vào button xoá <br> 4. Thông báo thành công khi xóa thành công hoặc thất bại khi xoá thất bại.| 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý nhóm học tập <br> 2. Mở nhóm cần rời khỏi ra, chọn phần cài đặt và ấn vào button rời nhóm <br> 3. Hệ thống sẽ kiểm tra để xoá nhóm <br> 4. Thông báo thành công khi xóa thành công hoặc thất bại khi xoá thất bại.| 
 | Dòng sự kiện phụ | Không có | 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
 | Post-condition | Thông báo xóa thành công / thất bại.|
 | Điểm mở rộng | Không có |
 
-##### 6.1.3 Sửa
-| Mô tả | Cho phép người dùng chỉnh sửa một đối tượng người dùng | 
+#### 6.3 Sửa thông tin nhóm học tập
+| Mô tả | Cho phép người dùng chỉnh sửa một đối tượng nhóm học tập | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý người dùng <br> 2. Người dùng chọn chức năng sau: • Người dùng <br> 3. Chọn  đối tượng cần sửa <br> 4. Thay đổi thông tin đối tượng. <br> 5. Hệ thống kiểm tra tính đúng đắn của đối tượng. <br> 6. Thông báo thành công khi sửa thành công hoặc thất bại khi sửa thất bại.| 
-| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác sửa trở về dòng sự kiện 3. Nếu thông tin không hợp lý thì thông báo lỗi và yêu cầu nhập lại.| 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý nhóm học tập <br> 2. Mở nhóm cần chỉnh sửa ra, chọn phần cài đặt <br> 3. Ấn vào button chỉnh sửa, thay đổi thông tin đối tượng cần chỉnh sửa. <br> 4. Hệ thống kiểm tra tính đúng đắn của đối tượng. <br> 5. Thông báo thành công khi sửa thành công hoặc thất bại khi sửa thất bại.| 
+| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác sửa trở về dòng sự kiện 2.| 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
 | Post-condition | Thông báo sửa thành công / thất bại.|
 | Điểm mở rộng | Không có |
 
-##### 6.1.4 Tìm kiếm
-
-| Mô tả | Cho phép người dùng tìm kiếm một đối tượng người dùng khác | 
+#### 6.4 Tìm kiếm nhóm học tập
+| Mô tả | Cho phép người dùng tìm kiếm một nhóm học tập | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý người dùng <br> 2. Người dùng chọn chức năng sau: • Người dùng <br> 3. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện.| 
-| Dòng sự kiện phụ | Không có| 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý nhóm học tập <br> 2. Người dùng chọn chức năng sau: • tìm kiếm (icon kính lúp) <br> 3. Nhập vào khung tìm kiếm ID của nhóm học tập (Không tìm kiếm theo tên hay bất kì gì khác để bảo mật tính riêng tư cho nhóm học tập) <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện.| 
+| Dòng sự kiện phụ | Có thể ấn button huỷ để quay lại sự kiện 1| 
 | Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý đã đăng nhập vào hệ thống | 
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
 | Post-condition | Không có.|
 | Điểm mở rộng | Không có |
 
-#### 6.2 Nhóm người dùng
-
-##### 6.2.1 Thêm
-
-| Mô tả | Cho phép người dùng thêm các nhóm người dùng | 
-| --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý người dùng <br> 2. Người dùng chọn chức năng sau: • Nhóm người dùng <br> 3. Chọn thêm mới 1 đối tượng <br> 4. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 5. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi được ghi vào CSDL, ngược lại nếu xác nhận hủy (Click vào button huỷ trong form thêm mới) thì tắt form thêm hoặc thêm thất bại thì thông báo lỗi và yêu cầu nhập lại.| 
-| Dòng sự kiện phụ | Nếu User chọn “Hủy” thì thao tác thêm bị thoát đi và bắt đầu lại dòng 3 sự kiện chính | 
-| Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý đã đăng nhập vào hệ thống | 
-| Post-condition | Thông báo ghi thành công/ thất bại.|
-| Điểm mở rộng | Không có |
-
-##### 6.2.2 Xóa
-| Mô tả | Cho phép người dùng xóa một đối tượng nhóm người dùng | 
-| --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý người dùng <br> 2. Người dùng chọn chức năng sau: • Nhóm người dùng <br> 3. Chọn đối tượng cần xóa và click vào button xoá <br> 4. Thông báo thành công khi xóa thành công hoặc thất bại khi xoá thất bại.| 
-| Dòng sự kiện phụ | Không có | 
-| Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý đã đăng nhập vào hệ thống | 
-| Post-condition | Thông báo xóa thành công / thất bại.|
-| Điểm mở rộng | Không có |
-
-##### 6.2.3 Sửa
-| Mô tả | Cho phép người dùng chỉnh sửa một đối tượng nhóm người dùng | 
-| --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý người dùng <br> 2. Người dùng chọn chức năng sau: • Nhóm người dùng <br> 3. Chọn đối tượng cần sửa <br> 4. Thay đổi thông tin đối tượng. <br> 5. Hệ thống kiểm tra tính đúng đắn của đối tượng. <br> 6. Thông báo thành công khi sửa thành công hoặc thất bại khi sửa thất bại.| 
-| Dòng sự kiện phụ | Chọn “Hủy” để chấm dứt thao tác sửa trở về dòng sự kiện 3. Nếu thông tin không hợp lý thì thông báo lỗi và yêu cầu nhập lại.| 
-| Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý đã đăng nhập vào hệ thống | 
-| Post-condition | Thông báo sửa thành công / thất bại.|
-| Điểm mở rộng | Không có |
-
-##### 6.2.4 Tìm kiếm
-
-| Mô tả | Cho phép người dùng tìm kiếm một đối tượng nhóm người dùng | 
-| --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý người dùng <br> 2. Người dùng chọn chức năng sau: • Nhóm người dùng <br> 3. Nhập vào khung tìm kiếm đối tượng mong muốn <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện.| 
-| Dòng sự kiện phụ | Không có| 
-| Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý đã đăng nhập vào hệ thống | 
-| Post-condition | Không có.|
-| Điểm mở rộng | Không có |
-
-##### 6.2.5 Phân quyền
-| Mô tả | Cho phép người dùng phân quyền cho một đối tượng nhóm người dùng | 
-| --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng Quản lý người dùng <br> 2. Người dùng chọn chức năng sau: • Nhóm người dùng <br> 3. Click vào button edit của đối tượng mong muốn phân quyền <br> 4. Thay đổi thông tin quyền hạn của đối tượng đó. <br> 5. Xác nhận lưu quyền hạn của đối tượng. <br> 6. Hiển thị thông báo thành công lên giao diện.| 
-| Dòng sự kiện phụ | Không có| 
-| Các yêu cầu đặc biệt | Không có |
-| Pre-condition| Người dùng là quản lý đã đăng nhập vào hệ thống | 
-| Post-condition | Không có.|
-| Điểm mở rộng | Không có |
-
-### 7. USECASE Quản lý quy định thư viện
+### 7. USECASE Quản lý tài liệu
 
 ![quy định](https://github.com/pdt1804/CNPM/assets/93442902/661d3f44-6624-4499-b5a2-59ca5621fa03)
 
