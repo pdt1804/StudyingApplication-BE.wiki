@@ -4,13 +4,13 @@
 ![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/ac7b2ba2-850e-4f17-9212-b2fbd02849ae)
 
 ### 2. USECASE Chức năng đăng nhập
-![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/608d0819-8486-435b-8f9c-77581eaac60a)
+![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/9bef844f-217f-4626-9ab9-08098d2b2839)
 
 ### 2.1 đăng nhập
 
 | Mô tả | Cho phép người dùng xác thực và đăng nhập vào tài khoản | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Truy cập vào trang web<br> 2. Người dùng điền đầy đủ thông tin username và password sau đó ấn vào button đăng nhập <br> 3. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi xác thực người dùng thành công, ngược lại không thành công nếu không tồn tại người dùng và yêu cầu nhập lại thông tin.| 
+| Dòng sự kiện chính| 1. Truy cập vào ứng dụng<br> 2. Người dùng điền đầy đủ thông tin username và password sau đó ấn vào button đăng nhập <br> 3. Hệ thông kiểm tra tính hợp lý chính xác. <br> 4. Thông báo thành công khi xác thực người dùng thành công, ngược lại không thành công nếu không tồn tại người dùng và yêu cầu nhập lại thông tin.| 
 | Dòng sự kiện phụ | Không có | 
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Không có | 
@@ -21,7 +21,7 @@
 
 | Mô tả | Cho phép người dùng tạo tài khoản | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Truy cập vào trang web <br> 2. Người dùng chọn chức năng sau: • Đăng ký tài khoản <br> 3. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 4. Hệ thông kiểm tra tính hợp lý chính xác. <br> 5. Thông báo tạo thành công khi được ghi vào CSDL hoặc tạo thất bại thì thông báo lỗi và yêu cầu nhập lại.| 
+| Dòng sự kiện chính| 1. Truy cập vào ứng dụng <br> 2. Người dùng chọn chức năng sau: • Đăng ký tài khoản <br> 3. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 4. Hệ thông kiểm tra tính hợp lý chính xác. <br> 5. Thông báo tạo thành công khi được ghi vào CSDL hoặc tạo thất bại thì thông báo lỗi và yêu cầu nhập lại.| 
 | Dòng sự kiện phụ | Nếu User ấn vào button "Đã có tài khoản", Quay trở lại màn hình đăng nhập | 
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Không có | 
@@ -32,7 +32,7 @@
 
 | Mô tả | Cho phép người dùng lấy lại tài khoản bằng cách đổi mật khẩu | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Truy cập vào trang web <br> 2. Người dùng chọn chức năng sau: • Quên mật khẩu <br> 3. Chọn 1 trong 2 cách là nhập vào mã khôi phục hoặc gửi mã xác nhận qua email <br> 4. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 5. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi xác nhận thành công và cho người dùng đổi mật khẩu, ngược lại nếu xác nhận không thành công thì thông báo mã khôi phục đã nhập không đúng và yêu cầu nhập lại.| 
+| Dòng sự kiện chính| 1. Truy cập vào ứng dụng<br> 2. Người dùng chọn chức năng sau: • Quên mật khẩu <br> 3. Chọn 1 trong 2 cách là nhập vào mã khôi phục hoặc gửi mã xác nhận qua email <br> 4. Người dùng nhập đầy đủ thông tin bắt buộc. <br> 5. Hệ thông kiểm tra tính hợp lý chính xác. <br> 6. Thông báo thành công khi xác nhận thành công và cho người dùng đổi mật khẩu, ngược lại nếu xác nhận không thành công thì thông báo mã khôi phục đã nhập không đúng và yêu cầu nhập lại.| 
 | Dòng sự kiện phụ | Nếu User chọn “Hủy”, thoát và bắt đầu lại dòng 3 sự kiện chính | 
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Không có | 
