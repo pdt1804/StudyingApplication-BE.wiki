@@ -1,2 +1,2 @@
 ### Sơ đồ màn hình chi tiết
-file:///C:/Users/DELL/Downloads/Final%20ma%CC%80n%20hi%CC%80nh.svg
+![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/91d5d8d3-3054-450e-a004-cf99978e7e3e)
