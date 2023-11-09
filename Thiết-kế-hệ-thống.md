@@ -1,5 +1,8 @@
 ## Hệ thống 3 lớp:
 
+### Ảnh minh hoạ
+![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/74c0f948-d18d-49cb-892c-4f25e93e6b43)
+
 ### Frontend (Trí)
 - Công nghệ là React Native
 - Sử dụng máy ảo Android Studio để khởi chạy
