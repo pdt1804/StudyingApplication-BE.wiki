@@ -1,4 +1,1 @@
-### Sơ đồ màn hình chi tiết
-![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/7b5ade5b-8cb8-400a-a0e6-5d9132feb854)
-
-Link chứa sơ đồ nếu không xem được (download về rồi mở ra hoặc mở ra trực tiếp bằng drawio: [Link đây](https://drive.google.com/file/d/1wNsvaowvFKweTX3SkfO7vur79VWgqjCu/view?usp=drive_link)
+### [Link Figma](https://www.figma.com/file/LjwxGQKQJDlgJBnijGzM7Z/Test-2nd?type=design&node-id=0%3A1&mode=design&t=A4bxzh19Rr8b9OvY-1&fbclid=IwAR3fe9b_98LWiIpYzZYda4MHqHRoFWjp-modEn2MwKgtt36-urEhnbm9iW0)
