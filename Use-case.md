@@ -6,6 +6,9 @@
 ### 2. USECASE Quản lí tài khoản
 ![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/45f630e8-8a8b-49bb-bb53-fa040a4d0eb5)
 
+Activity Diagram
+![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/0cbd27b2-f199-4f70-9248-a7c3667611d0)
+
 #### 2.1 Đăng nhập
 
 | Mô tả | Cho phép người dùng xác thực và đăng nhập vào tài khoản | 
