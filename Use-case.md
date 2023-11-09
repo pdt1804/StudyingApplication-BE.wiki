@@ -306,6 +306,16 @@
 | Post-condition | Không có.|
 | Điểm mở rộng | Không có |
 
+#### 7.4 Hiển thị tất cả tài liệu của nhóm
+| Mô tả | Cho phép người dùng xem tất cả tài liệu của nhóm | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập <br> 2. Chọn nhóm học tập <br> 3. Bấm vào mục tại liệu| 
+| Dòng sự kiện phụ | Không có| 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có.|
+| Điểm mở rộng | Không có |
+
 ### 8. USECASE Nhắn tin, trao đổi (cho bạn bè hoặc nhóm học tập)
 ![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/f4d0e5c9-0648-400f-870c-154583e499a7)
 
