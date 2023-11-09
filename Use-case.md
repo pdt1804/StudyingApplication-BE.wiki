@@ -243,6 +243,36 @@
 | Post-condition | Không có.|
 | Điểm mở rộng | Không có |
 
+#### 6.5 Xem nhóm học tập
+| Mô tả | Cho phép người dùng xem thông tin một nhóm học tập | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý nhóm học tập <br> 2. Người dùng có thể chọn nhóm học tập được load lên hoặc những nhóm học tập được tìm kiếm <br> 3. Hệ thống sẽ load và hiển thị thông tin nhóm| 
+| Dòng sự kiện phụ | Không có| 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có.|
+| Điểm mở rộng | Không có |
+
+#### 6.6 Tham gia nhóm học tập
+| Mô tả | Cho phép người dùng tham gia một nhóm học tập | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý nhóm học tập <br> 2. Người dùng chọn chức năng sau: • tìm kiếm (icon kính lúp) <br> 3. Nhập vào khung tìm kiếm ID của nhóm học tập (Không tìm kiếm theo tên hay bất kì gì khác để bảo mật tính riêng tư cho nhóm học tập) <br> 4. Hệ thống thực hiện tra cứu thông tin tương ứng. <br> 5. Hiển thị kết quả lên giao diện. <br> 6. Người dùng có thể click vào nhóm tham gia để xem thông tin nhóm và ấn tham gia nhóm để tham gia| 
+| Dòng sự kiện phụ | Không có| 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có.|
+| Điểm mở rộng | Không có |
+
+#### 6.7 Hiển thị tất cả các nhóm của user
+| Mô tả | Cho phép hiển thị tất cả các nhóm đã tham gia của người dùng | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng Quản lý nhóm học tập <br> 2. Hệ thống sẽ load danh sách nhóm đã tham gia của user và hiển thị nó ra giao diện| 
+| Dòng sự kiện phụ | Có thể ấn button huỷ để quay lại sự kiện 1| 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có.|
+| Điểm mở rộng | Không có |
+
 ### 7. USECASE Quản lý tài liệu (PDF, Word,...)
 ![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/c1271a95-daa8-4ee5-b814-fc082c0e90d0)
 
