@@ -355,7 +355,7 @@
 #### 9.2 Sửa đề tài thảo luận
 | Mô tả | Sửa đề tài thảo luận | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập muốn sửa <br> 2. Chọn mục thảo luận <br> 3. Chọn Đề tài <br> 4. Bấm vào đề tài muốn sửa <br> 5. Nhập tên đề tài mới và ấn sửa| 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập <br> 2. Chọn mục thảo luận <br> 3. Chọn Đề tài <br> 4. Bấm vào đề tài muốn sửa <br> 5. Nhập tên đề tài mới và ấn sửa| 
 | Dòng sự kiện phụ | Tại bước 5, nếu bấm huỷ sẽ quay lại bước 3 là hiển thị các đề tài đang có trong nhóm | 
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
@@ -365,7 +365,7 @@
 #### 9.3 Xoá đề tài thảo luận
 | Mô tả | Xoá đề tài thảo luận | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập muốn xoá <br> 2. Chọn mục thảo luận <br> 3. Chọn Đề tài <br> 4. Bấm vào đề tài muốn xoá <br> 5. Ấn xoá đề tài| 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập <br> 2. Chọn mục thảo luận <br> 3. Chọn Đề tài <br> 4. Bấm vào đề tài muốn xoá <br> 5. Ấn xoá đề tài| 
 | Dòng sự kiện phụ | Tại bước 5, nếu bấm huỷ sẽ quay lại bước 3 là hiển thị các đề tài đang có trong nhóm | 
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
@@ -375,7 +375,7 @@
 #### 9.4 Tìm kiếm đề tài thảo luận
 | Mô tả | Tìm kiếm đề tài thảo luận | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập muốn xoá <br> 2. Chọn mục thảo luận <br> 3. Chọn Đề tài <br> 4. Gõ vào thành tìm kiếm tên đề tài bạn muốn <br> 5. Hệ thống sẽ lọc ra và hiển thị| 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập  <br> 2. Chọn mục thảo luận <br> 3. Chọn Đề tài <br> 4. Gõ vào thành tìm kiếm tên đề tài bạn muốn <br> 5. Hệ thống sẽ lọc ra và hiển thị| 
 | Dòng sự kiện phụ | Không có | 
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
@@ -385,7 +385,7 @@
 #### 9.5 Hiển thị tất cả đề tài trong nhóm
 | Mô tả | Hiển thị tất cả đề tài trong nhóm | 
 | --------------- | --------------- | 
-| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập muốn xoá <br> 2. Chọn mục thảo luận <br> 3. Chọn Đề tài <br> 4. Hệ thống sẽ load và hiển thị ra cho ngời dùng| 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học <br> 2. Chọn mục thảo luận <br> 3. Chọn Đề tài <br> 4. Hệ thống sẽ load và hiển thị ra cho ngời dùng| 
 | Dòng sự kiện phụ | Không có | 
 | Các yêu cầu đặc biệt | Không có |
 | Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
@@ -394,3 +394,133 @@
 
 ### 10. USECASE Quản lí bài đăng thảo luận và trao đổi
 ![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/d09ca5e8-6264-4e79-b57f-4285f5c78405)
+
+#### 10.1 Tạo bài đăng
+| Mô tả | Tạo bài đăng | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập <br> 2. Chọn mục thảo luận <br> 3. Click tạo bài đăng <br> 4. Điền đầy đủ nội dung bài đăng và ấn đăng bài| 
+| Dòng sự kiện phụ | Ở bước 4, nếu bấm quay lai sẽ quay lại bước 2 | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có |
+| Điểm mở rộng | Không có |
+
+#### 10.2 Sửa bài đăng
+| Mô tả | Sửa bài đăng | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập <br> 2. Chọn mục thảo luận <br> 3. Click bài đăng muốn sửa <br> 4. Chỉnh sửa thông tin và bấm xác nhận| 
+| Dòng sự kiện phụ | Ở bước 4, nếu bấm quay lai sẽ quay lại bước 2 | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có |
+| Điểm mở rộng | Không có |
+
+#### 10.3 Xoá bài đăng
+| Mô tả | Xoá bài đăng | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập <br> 2. Chọn mục thảo luận <br> 3. Click bài đăng muốn xoá <br> 4. Bấm Xoá| 
+| Dòng sự kiện phụ | Ở bước 4, nếu bấm quay lai sẽ quay lại bước 2 | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có |
+| Điểm mở rộng | Không có |
+
+#### 10.4 Tìm kiếm bài đăng
+| Mô tả | Tìm kiếm bài đăng | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập <br> 2. Chọn mục thảo luận <br> 3. Nhập vào thanh tìm kiếm nội dung muốn tìm kiếm hoặc ấn lọc theo chủ đề <br> 4. Hệ thống sẽ lọc và hiển thị ra cho user| 
+| Dòng sự kiện phụ | Không có | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có |
+| Điểm mở rộng | Không có |
+
+#### 10.4 Hiển thị tất cả bài đăng
+| Mô tả | Hiển thị tất cả bài đăng | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập <br> 2. Chọn mục thảo luận <br> 3. Hệ thống sẽ hiển thị ra cho user tất cả bài đăng trong nhóm| 
+| Dòng sự kiện phụ | Không có | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có |
+| Điểm mở rộng | Không có |
+
+#### 10.6 Xem các comment trong bài đăng
+| Mô tả | Xem các comment trong bài đăng | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập <br> 2. Chọn mục thảo luận <br> 3. Chọn xem comment của bài đăng bạn muốn xem <br> 4. Hệ thống sẽ load các comment và hiển thị ra cho user| 
+| Dòng sự kiện phụ | Không có | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có |
+| Điểm mở rộng | Không có |
+
+#### 10.7 Tạo comment bài đăng
+| Mô tả | tạo comment bài đăng | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập <br> 2. Chọn mục thảo luận <br> 3. Chọn bài đăng bạn muốn comment<br> 4. Nhập nội dung comment và ấn gửi| 
+| Dòng sự kiện phụ | Không có | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có |
+| Điểm mở rộng | Không có |
+
+#### 10.8 Sửa comment bài đăng
+| Mô tả | Sửa comment bài đăng | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập <br> 2. Chọn mục thảo luận <br> 3. Chọn bài đăng bạn đã comment và muốn sửa comment<br> 4. Tìm comment của bạn và bấm chỉnh sửa <br> 5. Nhập nội dung mới và bấm sửa| 
+| Dòng sự kiện phụ | Không có | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có |
+| Điểm mở rộng | Không có |
+
+#### 10.9 Xoá comment bài đăng
+| Mô tả | Xoá comment bài đăng | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập <br> 2. Chọn mục thảo luận <br> 3. Chọn bài đăng bạn đã comment và muốn sửa comment<br> 4. Tìm comment của bạn và bấm Xoá | 
+| Dòng sự kiện phụ | Không có | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có |
+| Điểm mở rộng | Không có |
+
+#### 10.10 Xem các reply của comment 
+| Mô tả | Xem các reply của comment  | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập <br> 2. Chọn mục thảo luận <br> 3. Chọn xem comment của bài đăng<br> 4. Chọn xem các reply của comment <br> 5. Hệ thống sẽ lọc và hiển thị ra reply của comment và hiển thị ra cho user | 
+| Dòng sự kiện phụ | Không có | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có |
+| Điểm mở rộng | Không có |
+
+#### 10.11 Viết reply cho comment 
+| Mô tả | Viết reply cho comment   | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập <br> 2. Chọn mục thảo luận <br> 3. Chọn xem comment của bài đăng<br> 4. Chọn comment bạn muốn viết reply <br> 5. viết reply và ấn gửi | 
+| Dòng sự kiện phụ | Không có | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có |
+| Điểm mở rộng | Không có |
+
+#### 10.12 Sửa reply cho comment 
+| Mô tả | Sửa reply cho comment   | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập <br> 2. Chọn mục thảo luận <br> 3. Chọn xem comment của bài đăng<br> 4. Chọn xem reply của comment <br> 5. Tìm kiếm reply của bạn và bấm chỉnh sửa <br> 6. Nhập nội dung chỉnh sửa và ấn sửa | 
+| Dòng sự kiện phụ | Không có | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có |
+| Điểm mở rộng | Không có |
+
+#### 10.13 Xoá reply cho comment 
+| Mô tả | Xoá reply cho comment   | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập <br> 2. Chọn mục thảo luận <br> 3. Chọn xem comment của bài đăng<br> 4. Chọn xem reply của comment <br> 5. Tìm kiếm reply của bạn và bấm xoá | 
+| Dòng sự kiện phụ | Không có | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có |
+| Điểm mở rộng | Không có |
