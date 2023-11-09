@@ -150,7 +150,7 @@
 | Điểm mở rộng | Không có |
 
 #### 5.3 Tìm kiếm bạn bè
-| Mô tả | Cho phép người dùng tìm kiếm bạn bè theo ID, hoặc theo tiêu chí: điểm mạnh và điểm yếu, cùng tuổi hay cùng ngành, Hệ thống sẽ lọc ra danh sách các user khác phù hợp với mình hoặc sẽ chọn ra 1 người phù hợp với mình nhất | 
+| Mô tả | Cho phép người dùng tìm kiếm bạn bè theo ID | 
 | --------------- | --------------- | 
 | Dòng sự kiện chính| 1. Vào chức năng quản lí bạn bè, chọn mục tìm kiếm <br> 2. Chọn phương thức tìm kiếm trong 3 phương thức trên <br> 3. Hệ thống sẽ lọc ra (những) người phù hợp gửi đến bạn để bạn chọn và kết bạn.
 | Dòng sự kiện phụ | Nếu ấn vào button "trở lại" ở bước 3 thì sẽ quay về bước 2 để thực hiện tìm kiếm mới, Nếu ấn vào button "trở lại" ở bước 2 thì sẽ quay về bước 1 để thực hiện chọn cách tìm kiếm khác|
@@ -341,6 +341,56 @@
 
 ### 9. USECASE Quản lí chủ đề thảo luận
 ![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/2fcae51b-0c04-482e-9f09-5103785342d1)
+
+#### 9.1 Thêm đề tài thảo luận
+| Mô tả | Thêm đề tài thảo luận | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập muốn thêm <br> 2. Chọn mục thảo luận <br> 3. Chọn Đề tài <br> 4. Bấm vào thêm đề tài <br> 5. Nhập tên đề tài mới và ấn thêm | 
+| Dòng sự kiện phụ | Tại bước 5, nếu bấm huỷ sẽ quay lại bước 3 là hiển thị các đề tài đang có trong nhóm | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có |
+| Điểm mở rộng | Không có |
+
+#### 9.2 Sửa đề tài thảo luận
+| Mô tả | Sửa đề tài thảo luận | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập muốn sửa <br> 2. Chọn mục thảo luận <br> 3. Chọn Đề tài <br> 4. Bấm vào đề tài muốn sửa <br> 5. Nhập tên đề tài mới và ấn sửa| 
+| Dòng sự kiện phụ | Tại bước 5, nếu bấm huỷ sẽ quay lại bước 3 là hiển thị các đề tài đang có trong nhóm | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có |
+| Điểm mở rộng | Không có |
+
+#### 9.3 Xoá đề tài thảo luận
+| Mô tả | Xoá đề tài thảo luận | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập muốn xoá <br> 2. Chọn mục thảo luận <br> 3. Chọn Đề tài <br> 4. Bấm vào đề tài muốn xoá <br> 5. Ấn xoá đề tài| 
+| Dòng sự kiện phụ | Tại bước 5, nếu bấm huỷ sẽ quay lại bước 3 là hiển thị các đề tài đang có trong nhóm | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có |
+| Điểm mở rộng | Không có |
+
+#### 9.4 Tìm kiếm đề tài thảo luận
+| Mô tả | Tìm kiếm đề tài thảo luận | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập muốn xoá <br> 2. Chọn mục thảo luận <br> 3. Chọn Đề tài <br> 4. Gõ vào thành tìm kiếm tên đề tài bạn muốn <br> 5. Hệ thống sẽ lọc ra và hiển thị| 
+| Dòng sự kiện phụ | Không có | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có |
+| Điểm mở rộng | Không có |
+
+#### 9.5 Hiển thị tất cả đề tài trong nhóm
+| Mô tả | Hiển thị tất cả đề tài trong nhóm | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí nhóm học tập -> chọn nhóm học tập muốn xoá <br> 2. Chọn mục thảo luận <br> 3. Chọn Đề tài <br> 4. Hệ thống sẽ load và hiển thị ra cho ngời dùng| 
+| Dòng sự kiện phụ | Không có | 
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có |
+| Điểm mở rộng | Không có |
 
 ### 10. USECASE Quản lí bài đăng thảo luận và trao đổi
 ![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/d09ca5e8-6264-4e79-b57f-4285f5c78405)
