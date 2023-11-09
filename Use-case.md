@@ -1,10 +1,10 @@
 ## SƠ ĐỒ USECASE
 
 ### 1. Sơ đồ USECASE tổng quát
-![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/ac7b2ba2-850e-4f17-9212-b2fbd02849ae)
+![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/dadecc02-e64c-47d3-89bd-e6c208952dd1)
 
 ### 2. USECASE Quản lí tài khoản
-![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/9bef844f-217f-4626-9ab9-08098d2b2839)
+![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/45f630e8-8a8b-49bb-bb53-fa040a4d0eb5)
 
 #### 2.1 Đăng nhập
 
@@ -40,7 +40,7 @@
 | Điểm mở rộng | Không có |
 
 ### 3. USECASE Quản lý thông báo
-![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/2679423f-7f94-411b-80cb-9a99ef38f38f)
+![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/5bfe31b9-847f-4a3b-9845-8b828e26e7c1)
 
 #### 3.1 Thêm thông báo (Tạo và gửi thông báo)
 | Mô tả | Cho phép người dùng thêm các đối tượng thông báo | 
@@ -94,7 +94,7 @@
 
 
 ### 4. USECASE Quản lý thông tin cá nhân
-![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/88fdc276-b410-46d5-a083-78d61c47a96f)
+![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/0f6b1444-2420-4bed-b15a-a9aa37060bee)
 
 #### 4.1 Xem thông tin cá nhân
 | Mô tả | Cho phép người dùng lấy tất cả thông tin của tài khoản| 
@@ -127,7 +127,7 @@
 | Điểm mở rộng | Không có |
 
 ### 5. USECASE Quản lý bạn bè
-![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/39957770-19b3-45c7-b89c-48bb1e330689)
+![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/6c9090f1-7cde-43c8-9b4b-82fdca73f746)
 
 #### 5.1 Thêm bạn bè
 | Mô tả | Cho phép người dùng thêm bạn bè | 
@@ -181,7 +181,7 @@
 | Điểm mở rộng | Không có |
 
 ### 6. USECASE Quản lý nhóm học tập
-![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/0df9f51b-c4e0-48b9-a72c-188e408ffc6b)
+![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/bdf2529f-40ca-4b7a-96f3-b508e45a3e15)
 
 #### 6.1 Thêm nhóm học tập
 | Mô tả | Cho phép người dùng thêm các nhóm học tập | 
@@ -224,7 +224,7 @@
 | Điểm mở rộng | Không có |
 
 ### 7. USECASE Quản lý tài liệu (PDF, Word,...)
-![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/6477fc06-3189-48a0-b59e-fcac8ed8de43)
+![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/c1271a95-daa8-4ee5-b814-fc082c0e90d0)
 
 #### 7.1 Thêm tài liệu
 | Mô tả | Cho phép người dùng thêm tài liệu | 
@@ -257,7 +257,7 @@
 | Điểm mở rộng | Không có |
 
 ### 8. USECASE Nhắn tin, trao đổi (cho bạn bè hoặc nhóm học tập)
-![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/33f9b3a4-c1e0-4b9e-992f-5e6b3a6f773b)
+![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/f4d0e5c9-0648-400f-870c-154583e499a7)
 
 #### 8.1 Soạn và gửi tin nhắn
 | Mô tả | Cho phép người dùng gửi tin nhắn cho người dùng khác hoặc gửi trong nhóm học tập | 
@@ -278,3 +278,9 @@
 | Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
 | Post-condition | Không có |
 | Điểm mở rộng | Không có |
+
+### 9. USECASE Quản lí chủ đề thảo luận
+![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/2fcae51b-0c04-482e-9f09-5103785342d1)
+
+### 10. USECASE Quản lí bài đăng thảo luận và trao đổi
+![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/d09ca5e8-6264-4e79-b57f-4285f5c78405)
