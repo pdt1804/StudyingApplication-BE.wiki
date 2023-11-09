@@ -180,6 +180,26 @@
 | Post-condition | Không có |
 | Điểm mở rộng | Không có |
 
+#### 5.5 Lấy danh sách bạn bè của user
+| Mô tả | Hiển thị danh sách người dùng | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí bạn bè, chọn mục tìm kiếm <br> 2. Hệ thống sẽ load dữ liệu để hiển thị danh sách bạn bè của user|
+| Dòng sự kiện phụ | Không có|
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có |
+| Điểm mở rộng | Không có |
+
+#### 5.6 Xem thông tin user
+| Mô tả | Hiển thị thông tin người dùng | 
+| --------------- | --------------- | 
+| Dòng sự kiện chính| 1. Vào chức năng quản lí bạn bè, chọn mục tìm kiếm hoặc gõ vào thanh tìm kiếm nội dung tìm kiếm <br> 2. Chọn user muốn xem thông tin <br> 3. Hệ thống sẽ load thông tin user đó lên để hiển thị ra|
+| Dòng sự kiện phụ | Không có|
+| Các yêu cầu đặc biệt | Không có |
+| Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
+| Post-condition | Không có |
+| Điểm mở rộng | Không có |
+
 ### 6. USECASE Quản lý nhóm học tập
 ![image](https://github.com/pdt1804/SE121.O11.PMCL/assets/128351905/bdf2529f-40ca-4b7a-96f3-b508e45a3e15)
 
