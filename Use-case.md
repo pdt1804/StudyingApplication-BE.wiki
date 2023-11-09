@@ -524,3 +524,7 @@
 | Pre-condition| Người dùng đã đăng nhập vào hệ thống | 
 | Post-condition | Không có |
 | Điểm mở rộng | Không có |
+
+
+### Lưu trữ hình ảnh các diagram
+[Lưu trữ các Diagram (Use Case Diagram, Activity Diagram, Class Diagram)](https://drive.google.com/drive/folders/1WJBpY1g_x8K4IgFvEt2So4-D8xuk2_Xi?usp=drive_link)
